@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+web3==6.19.0
+eth-account>=0.13.0
+loguru
+pyjwt
+requests
